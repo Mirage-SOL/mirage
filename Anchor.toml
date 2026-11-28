@@ -8,3 +8,5 @@ mirage = "ywFfigHHQdNXqW1ntb9T17vwiJozcmEfX1ewUW4vwJhf"
 cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
+
+

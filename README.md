@@ -1,4 +1,4 @@
-# mirage
+﻿# mirage
 
 Private transfers on Solana.
 
@@ -28,3 +28,4 @@ Circuit in progress.
 ## License
 
 MIT
+
