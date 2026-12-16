@@ -1,0 +1,20 @@
+{
+  "name": "mirage-seal",
+  "private": true,
+  "type": "module",
+  "description": "Post-quantum order sealing (X25519 + ML-KEM-768 hybrid). Builds dist/seal.js for the browser.",
+  "scripts": {
+    "keygen": "node keygen.mjs",
+    "build": "esbuild browser.mjs --bundle --format=esm --minify --target=es2020 --legal-comments=eof --outfile=dist/seal.js",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "@noble/ciphers": "^2.4.0",
+    "@noble/curves": "^2.4.0",
+    "@noble/hashes": "^2.4.0",
+    "@noble/post-quantum": "^0.7.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

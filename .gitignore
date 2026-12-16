@@ -1,3 +1,8 @@
-﻿target/
+target/
 node_modules/
+dist/
 .DS_Store
+
+# matcher secret key: never commit
+keys/
+*.secret.json
