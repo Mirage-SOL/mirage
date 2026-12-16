@@ -3,7 +3,7 @@
 A private order book for Solana, in development. Limit orders are sealed on the trader's device with
 post-quantum encryption, so bots can't read the price or size.
 
-[Site](https://mirage-olive-one.vercel.app) · [X](https://x.com/solmirage)
+[Site](https://miragesol.site) · [X](https://x.com/solmirage)
 
 Not affiliated with Mirage Protocol, which targets EVM yield tokens.
 
